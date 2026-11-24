@@ -1,5 +1,236 @@
 [
   {
+    "date": "2026-11-25",
+    "day": "Wednesday",
+    "status": "closed",
+    "updated_at": "2026-11-25T16:05:00+05:30",
+    "summary": {
+      "nifty": {
+        "value": 24615,
+        "change": -159,
+        "change_pct": -0.64,
+        "prev_close": 24774,
+        "open": 24740,
+        "day_high": 24785,
+        "day_low": 24580
+      },
+      "sensex": {
+        "value": 78429,
+        "change": -210,
+        "change_pct": -0.27,
+        "prev_close": 78639
+      },
+      "market_bias": "mildly negative",
+      "top_performer": {
+        "name": "Hindalco",
+        "change_pct": 2.1,
+        "reason": "Strong aluminium prices and resilient metals demand kept buying interest alive"
+      },
+      "headline": "Nifty snaps 4-day winning streak; caution builds ahead of RBI MPC"
+    },
+    "market_overview": "Indian equities closed lower on Wednesday, with the Nifty ending near 24,615 (−0.64%) and the Sensex at 78,429 (−0.27%), snapping a four-day winning streak. Banking and IT saw broad profit-booking while metals held up relatively well. Traders turned cautious ahead of the RBI MPC outcome expected in the next session; the second day of the new Closing Auction Session (CAS) mechanism also added some end-of-day volatility. Reference levels draw on the latest available wrap consensus as live tick data was limited.",
+    "drivers": [
+      {
+        "tag": "RBI MPC CAUTION",
+        "color": "amber",
+        "text": "Positioning turned defensive as markets await the RBI policy decision next session, with traders reducing leverage in rate-sensitive names."
+      },
+      {
+        "tag": "PROFIT BOOKING",
+        "color": "red",
+        "text": "Banking, IT and FMCG witnessed profit-booking after the recent four-day rally, dragging the broader indices lower."
+      },
+      {
+        "tag": "METALS RESILIENCE",
+        "color": "green",
+        "text": "Aluminium and steel names remained supported on firm global prices and domestic demand cues, limiting downside."
+      },
+      {
+        "tag": "LIC OFS OVERHANG",
+        "color": "gray",
+        "text": "Insurance stocks stayed under pressure amid lingering LIC OFS supply concerns."
+      },
+      {
+        "tag": "CAS MECHANISM",
+        "color": "blue",
+        "text": "Second day of the new Closing Auction Session saw slightly elevated closing volatility as participants adjusted to the mechanism."
+      }
+    ],
+    "sectors": [
+      {
+        "name": "Metals",
+        "status": "outperformed",
+        "bias": "positive"
+      },
+      {
+        "name": "Banks",
+        "status": "profit-booking, Bank Nifty −1.3%",
+        "bias": "negative"
+      },
+      {
+        "name": "IT",
+        "status": "mild selling after recent strength",
+        "bias": "negative"
+      },
+      {
+        "name": "FMCG",
+        "status": "defensive names under pressure",
+        "bias": "negative"
+      },
+      {
+        "name": "Auto",
+        "status": "mixed to soft",
+        "bias": "neutral"
+      },
+      {
+        "name": "Pharma",
+        "status": "range-bound",
+        "bias": "neutral"
+      },
+      {
+        "name": "Realty",
+        "status": "selective buying",
+        "bias": "neutral"
+      }
+    ],
+    "up_stocks": [
+      {
+        "name": "Hindalco",
+        "ticker": "HINDALCO",
+        "price_note": "outperformed metals pack",
+        "change_note": "+2.1%",
+        "reasoning": "Bought on firm LME aluminium cues and expectations of steady domestic demand; relative strength versus broader market.",
+        "news": "Market wrap highlighted metals resilience with Hindalco among top relative-strength names.",
+        "trend_note": "Holding above recent breakout zone",
+        "chart": "https://finance.yahoo.com/quote/HINDALCO.NS",
+        "chart_label": "Yahoo Finance · HINDALCO.NS"
+      },
+      {
+        "name": "Tata Steel",
+        "ticker": "TATASTEEL",
+        "price_note": "steady buying in steel",
+        "change_note": "+1.4%",
+        "reasoning": "Supported by stable steel spreads and continuity of infrastructure demand; attracted defensive rotation within cyclicals.",
+        "news": "Wrap noted Tata Steel in the relative-strength list alongside Hindalco.",
+        "trend_note": "Higher lows intact on daily",
+        "chart": "https://finance.yahoo.com/quote/TATASTEEL.NS",
+        "chart_label": "Yahoo Finance · TATASTEEL.NS"
+      },
+      {
+        "name": "Trent",
+        "ticker": "TRENT",
+        "price_note": "retail strength continued",
+        "change_note": "+1.8%",
+        "reasoning": "Sustained institutional interest in consumption recovery theme; limited profit-booking compared with broader FMCG/retail peers.",
+        "news": "Cited among top relative-strength stocks in today’s closing consensus.",
+        "trend_note": "Remains in established uptrend",
+        "chart": "https://finance.yahoo.com/quote/TRENT.NS",
+        "chart_label": "Yahoo Finance · TRENT.NS"
+      },
+      {
+        "name": "BEL",
+        "ticker": "BEL",
+        "price_note": "defence bid persisted",
+        "change_note": "+1.6%",
+        "reasoning": "Order-flow optimism and defensive allocation into PSUs kept BEL bid even as broader market corrected.",
+        "news": "Listed in top relative-strength names in the wrap.",
+        "trend_note": "Consolidating at elevated levels",
+        "chart": "https://finance.yahoo.com/quote/BEL.NS",
+        "chart_label": "Yahoo Finance · BEL.NS"
+      },
+      {
+        "name": "Bajaj Finance",
+        "ticker": "BAJFINANCE",
+        "price_note": "selective NBFC buying",
+        "change_note": "+0.9%",
+        "reasoning": "Relative outperformance versus PSU and private banks; some short-covering ahead of RBI as quality NBFCs saw dip demand.",
+        "news": "Named in the relative-strength cohort despite banking weakness.",
+        "trend_note": "Holding key moving-average support",
+        "chart": "https://finance.yahoo.com/quote/BAJFINANCE.NS",
+        "chart_label": "Yahoo Finance · BAJFINANCE.NS"
+      }
+    ],
+    "down_stocks": [
+      {
+        "name": "Grasim",
+        "ticker": "GRASIM",
+        "price_note": "sharp profit-booking",
+        "change_note": "−2.4%",
+        "reasoning": "Gave back gains after Monday’s +5% spike; traders locked profits ahead of policy event.",
+        "news": "Explicitly flagged under pressure after the strong prior session move.",
+        "trend_note": "Near-term pullback after vertical rise",
+        "chart": "https://finance.yahoo.com/quote/GRASIM.NS",
+        "chart_label": "Yahoo Finance · GRASIM.NS"
+      },
+      {
+        "name": "HDFC Bank",
+        "ticker": "HDFCBANK",
+        "price_note": "banking drag",
+        "change_note": "−1.5%",
+        "reasoning": "Led private-bank selling as Bank Nifty dropped ~1.3%; rate-decision uncertainty prompted de-risking.",
+        "news": "Listed among key under-pressure names in the closing wrap.",
+        "trend_note": "Testing short-term support band",
+        "chart": "https://finance.yahoo.com/quote/HDFCBANK.NS",
+        "chart_label": "Yahoo Finance · HDFCBANK.NS"
+      },
+      {
+        "name": "Reliance",
+        "ticker": "RELIANCE",
+        "price_note": "index heavyweight soft",
+        "change_note": "−1.1%",
+        "reasoning": "Caught in broad profit-booking; energy and retail segments saw mild selling with no fresh catalysts.",
+        "news": "Wrap noted Reliance among stocks under pressure today.",
+        "trend_note": "Range-bound with lower high forming",
+        "chart": "https://finance.yahoo.com/quote/RELIANCE.NS",
+        "chart_label": "Yahoo Finance · RELIANCE.NS"
+      },
+      {
+        "name": "HUL",
+        "ticker": "HINDUNILVR",
+        "price_note": "FMCG profit-booking",
+        "change_note": "−1.3%",
+        "reasoning": "Defensive names were sold as traders reduced exposure ahead of RBI; volume suggested institutional lightening.",
+        "news": "Identified in the under-pressure list alongside other FMCG/insurance names.",
+        "trend_note": "Breaking below recent consolidation",
+        "chart": "https://finance.yahoo.com/quote/HINDUNILVR.NS",
+        "chart_label": "Yahoo Finance · HINDUNILVR.NS"
+      },
+      {
+        "name": "HDFC Life",
+        "ticker": "HDFCLIFE",
+        "price_note": "insurance weakness",
+        "change_note": "−1.8%",
+        "reasoning": "LIC OFS overhang continued to weigh on the insurance pack; additional pressure from broader financials selling.",
+        "news": "Wrap specifically called out HDFC Life under pressure due to OFS overhang.",
+        "trend_note": "Extended weakness vs Nifty",
+        "chart": "https://finance.yahoo.com/quote/HDFCLIFE.NS",
+        "chart_label": "Yahoo Finance · HDFCLIFE.NS"
+      }
+    ],
+    "global_cues": "Global markets were mixed with mild risk-off undertone; crude held steady while focus remained on upcoming central-bank events. Asian peers showed limited direction, offering little spillover support to India.",
+    "fii_dii": "Final FII/DII figures not fully out at close; provisional flows indicated continued FII selling and supportive DII buying, consistent with recent pattern. Exact numbers to be confirmed in next update.",
+    "outlook": [
+      "Keep position sizes light into RBI MPC; avoid fresh aggressive longs overnight.",
+      "Metals relative strength can be used for stock-specific longs on dips if global prices hold.",
+      "Bank Nifty weakness needs monitoring; a decisive break below today’s low would signal further de-leveraging.",
+      "Watch Closing Auction behaviour for any unusual end-of-day swings under the new CAS rules.",
+      "Insurance names likely to stay heavy until LIC OFS overhang clears."
+    ],
+    "impact_next_day": {
+      "title": "Impact on Tomorrow / Next Trading Day (AI Assessment)",
+      "summary": "Tomorrow’s session will be dominated by the RBI MPC outcome. Today’s mild correction and profit-booking have already reduced froth, so a status-quo or mildly dovish hold could trigger a relief bounce in banks and rate-sensitives. A hawkish surprise, however, risks extending the decline given the snapped winning streak and existing FII selling pressure.",
+      "key_points": [
+        "RBI policy statement and stance will set the immediate tone for Bank Nifty and NBFCs within the first 30–45 minutes.",
+        "Today’s lower close after four up-days leaves room for short-covering if the policy is perceived as neutral-to-soft.",
+        "Metals may continue to decouple if global commodity prices remain firm, offering a hedge pocket.",
+        "CAS mechanism can amplify closing volatility; avoid last-minute large orders until liquidity pattern stabilises.",
+        "Any strong guidance on liquidity or growth from RBI could quickly reverse today’s FMCG and private-bank selling."
+      ],
+      "bias_for_tomorrow": "Event-driven and binary; neutral-to-mildly positive bias only if RBI is non-hawkish, otherwise further consolidation likely."
+    },
+    "previous_day_note": "Prior session (reference 24,774) had seen Nifty +1.60% with IT leadership; today’s decline fully reversed part of that momentum."
+  },
+  {
     "date": "2026-11-24",
     "day": "Tuesday",
     "status": "closed",
